@@ -112,12 +112,12 @@
 ```jsonc
 {
   {
-    name : string,
-    description: string,
-    permissions : Array [
+    name : string, //required
+    description: string, //required
+    permissions : Array //required [
         {
-            name: string,
-            actions: Array [string]
+            name: string, //required
+            actions: Array [string //required] //required
         }
     ]
   }
