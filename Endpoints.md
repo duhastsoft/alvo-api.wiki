@@ -59,7 +59,7 @@
   - 400 - Validation errors
   - 404 - Question not found
 
-### `POST/user/login` - logins to api
+### `POST/user/login` - logs to api
 
 - Body - json
 ```jsonc
