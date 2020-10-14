@@ -1,9 +1,27 @@
 # Endpoints `/api/v1`
 ## Questions
 
-### `PUT /question/{id}`
+### `POST /question` - creates question
 
-Updates question
+- Body - json
+```jsonc
+{
+  text: "string", // required
+  answer1: "string", //required
+  answer2: "string", //required
+  answer3: "string", //required
+  answer4: "string", //required
+  rightAnswer: 0, // required - int
+  image: "url",
+  categoryId: 0 // int
+}
+```
+- Responses
+  - 200 - Question model, including generated id
+  - 400 - Validation errors
+  - 404 - Category not found
+
+### `PUT /question/{id}` - updates question
 
 - Path
   - id - int
@@ -21,8 +39,17 @@ Updates question
 }
 ```
 
-### `DELETE /question/{id}`
-Deletes question with provided id
+- Responses
+  - 200 - Question model with updated 
+  - 400 - Validation errors
+  - 404 - Question or category not found 
+
+### `DELETE /question/{id}` - deletes question
 
 - Path
   - id - int
+
+- Responses
+  - 200 - Deletion successful message
+  - 400 - Validation errors
+  - 404 - Question not found
