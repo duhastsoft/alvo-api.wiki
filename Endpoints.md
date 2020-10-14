@@ -1,6 +1,11 @@
 # Endpoints `/api/v1`
 ## Questions
 
+### `GET /question` - returns list of all questions
+- Responses
+  - 200 - json
+    `{ length: int, data: question[] }`
+
 ### `POST /question` - creates question
 
 - Body - json
