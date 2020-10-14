@@ -59,7 +59,9 @@
   - 400 - Validation errors
   - 404 - Question not found
 
-### `POST/user/login` - logs to api
+## User
+
+### `POST /user/login` - logs to api
 
 - Body - json
 ```jsonc
@@ -71,7 +73,24 @@
 ```
 
 - Responses
-  - 200 - Successfully sign in 
+  - 200 - Successfully sign on 
   - 400 - Validation errors
   - 401 - Process error
   - 403 - Account blocked
+
+### `POST /user/register` - register a user
+
+- Body - json
+```jsonc
+{
+  account : string, //  required
+  password : string,// required
+  email : string, // required
+  role : string // required
+}
+```
+
+- Responses
+  - 200 - User created
+  - 400 - Validation errors
+  - 422 - Bad input data
