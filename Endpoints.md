@@ -58,3 +58,20 @@
   - 200 - Deletion successful message
   - 400 - Validation errors
   - 404 - Question not found
+
+### `POST/user/login` - logins to api
+
+- Body - json
+```jsonc
+{
+  account : string, // one required
+  password : string,// required
+  email : string // one required
+}
+```
+
+- Responses
+  - 200 - Successfully sign in 
+  - 400 - Validation errors
+  - 401 - Process error
+  - 403 - Account blocked
