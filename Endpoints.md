@@ -73,7 +73,7 @@
 ```
 
 - Responses
-  - 200 - Successfully sign on 
+  - 200 - Returns login token
   - 400 - Validation errors
   - 401 - Process error
   - 403 - Account blocked
@@ -94,3 +94,36 @@
   - 200 - User created
   - 400 - Validation errors
   - 422 - Bad input data
+
+### `POST /user/logout` - closes session
+
+- Header - Authorization Token
+
+- Responses
+  - 200 - Token invalidaded
+  - 401 - Not verified user, bad JWT or lack of permissions
+  - 422 - Bad input data
+
+## Role
+
+### `POST /role` - creates role
+
+- Body - json
+```jsonc
+{
+  {
+    name : string,
+    description: string,
+    permissions : Array [
+        {
+            name: string,
+            actions: Array [string]
+        }
+    ]
+  }
+}
+```
+
+- Responses
+  - 201 - Role created
+  - 400 - Validation errors
