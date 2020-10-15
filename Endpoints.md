@@ -100,9 +100,8 @@
 - Header - Authorization Token
 
 - Responses
-  - 200 - Token invalidaded
-  - 401 - Not verified user, bad JWT or lack of permissions
-  - 422 - Bad input data
+  - 200 - Token invalidated
+  - 401 - Not verified user, bad JWT, or lack of permissions
 
 ## Role
 
