@@ -66,9 +66,8 @@
 - Body - json
 ```jsonc
 {
-  account : string, // one required
+  account : string, // required
   password : string,// required
-  email : string // one required
 }
 ```
 
