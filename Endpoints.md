@@ -125,3 +125,36 @@
 - Responses
   - 201 - Role created
   - 400 - Validation errors
+
+## Category
+
+###  `GET /category` - List categories
+
+- Responses
+  - 200 - json
+
+
+## Quiz
+
+### `GET /quiz` - Generates a category-based quiz
+- Query params
+  - category (int) - category id to generate quiz from (default: 1)
+  - limit (int) - number of questions the quiz will have (min: 5, max: 50, default: 20)
+
+- Responses
+  - 200 - json
+  - 400 - errors in query params
+
+
+### `GET /quiz/vmt` - Generates a VMT style quiz (10 questions per category)
+- Responses
+  - 200 - json
+
+### `GET /quiz/free` - Generates a random quiz with specified limit of questions
+- Query params
+  - limit (int) - number of questions the quiz will have (min: 5, max: 50, default: 20)
+
+- Responses
+  - 200 - json
+  - 400 - errors in query params
+
