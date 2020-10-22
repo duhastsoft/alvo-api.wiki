@@ -158,15 +158,45 @@
   - 200 - json
   - 400 - errors in query params
 
+## Service-category
+
+### `GET /all` - Returns list with all categories
+
+- Responses
+  - 200 - json
+
+### `GET /expanded` - Returns a list with all categories with an array of the services that connected to them
+- Responses
+  - 200 - json
+
+### `GET /:id` - Returns a category with all it's details
+- Params
+  - id(string) must be a positive integer 
+- Responses
+  - 200 - json
+
+### `POST /` - Creates a service category
+- Body - json
+```jsonc
+{
+    name : string, // required
+    description : string //required
+}
+```
+
+- Responses
+  - 201 - json record created
+  - 400 - errors in query params
+
 ## Service
 
-### `GET /all` - Returns list with all services
+### `GET /all` - Returns a list with all services
 
 - Responses
   - 200 - json
 
 
-### `GET /search` - Returns list of services with a name like the query param
+### `GET /search` - Returns a list of services with a name like the query param
 - Query params
   - name (string) must be a string
 - Responses
