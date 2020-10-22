@@ -104,7 +104,7 @@
 
 ## Role
 
-### `POST /role` - creates role
+### `POST /role` - Creates role
 
 - Body - json
 ```jsonc
@@ -158,3 +158,39 @@
   - 200 - json
   - 400 - errors in query params
 
+## Service
+
+### `GET /all` - Returns list with all services
+
+- Responses
+  - 200 - json
+
+
+### `GET /search` - Returns a list of services that have a name like the param
+- Query params
+  - name (string) must be a string
+- Responses
+  - 200 - json
+  - 400 - errors in query params
+
+### `Post /` - Creates a service
+- Body - json
+```jsonc
+{
+    name : string, //required
+    description : string, //required
+    serviceHours: string, // required - format: "12:00-16:00"
+    contactNumber: string, // required - format: "2033-3020"
+    address: string, //required
+    contactName: string, // can be blank ""
+    image: string, // required url
+    latitud: string, // can be blank ""
+    longitude: string, // can be blank ""
+    priceRange: string, // required - format: "$$", "$" 
+    categoryId: string // required
+}
+```
+
+- Responses
+  - 201 - json record created
+  - 400 - errors in query params
