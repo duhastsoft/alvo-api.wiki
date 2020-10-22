@@ -171,7 +171,7 @@
 
 ### `GET /:id` - Returns a category with all it's details
 - Params
-  - id(string) must be a positive integer 
+  - id(integer) must be a positive integer 
 - Responses
   - 200 - json
 
