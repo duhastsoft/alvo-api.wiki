@@ -166,7 +166,7 @@
   - 200 - json
 
 
-### `GET /search` - Returns a list of services that have a name like the param
+### `GET /search` - Returns list of services with a name like the query param
 - Query params
   - name (string) must be a string
 - Responses
