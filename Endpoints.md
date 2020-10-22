@@ -165,7 +165,7 @@
 - Responses
   - 200 - json
 
-### `GET /expanded` - Returns a list with all categories with an array of the services that connected to them
+### `GET /expanded` - Returns a list with all categories containing an array of the services related to them
 - Responses
   - 200 - json
 
