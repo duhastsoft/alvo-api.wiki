@@ -136,7 +136,7 @@
 
 ## Quiz
 
-### `GET /quiz` - Generates a category-based quiz
+### `GET /quiz/category` - Generates a category-based quiz
 - Query params
   - category (int) - category id to generate quiz from (default: 1)
   - limit (int) - number of questions the quiz will have (min: 5, max: 50, default: 20)
